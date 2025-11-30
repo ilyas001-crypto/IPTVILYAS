@@ -1,0 +1,25 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="alaoula" tvg-name="Al Aoula" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/%D8%B4%D8%B9%D8%A7%D8%B1_%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89_Al_Aoula_Tv_Logo.png" group-title="Maroc",Al Aoula
+https://stream-lb.livemedia.ma/alaoula/hls/stream_0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="2m" tvg-name="2M" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/a/ac/2M_Logo.svg" group-title="Maroc",2M
+https://stream-lb.livemedia.ma/2m/hls/stream_0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="medi1tv" tvg-name="Medi 1 TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/Medi_1_TV_logo.png" group-title="Maroc",Medi 1 TV
+https://stream-lb.livemedia.ma/medi1tv-maghreb/hls/stream_0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="arryadia" tvg-name="Arryadia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/Logo%2Barryadia%2Bmorocco.png" group-title="Sports",Arryadia
+https://stream-lb.livemedia.ma/arryadia/hls/stream_0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="arryadia-tnt" tvg-name="Arryadia TNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/Logo%2Barryadia%2Bmorocco.png" group-title="Sports",Arryadia TNT
+https://stream-lb.livemedia.ma/arryadia-tnt/hls/stream_0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="laayoune" tvg-name="Laayoune TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Laayoune_Tv.png" group-title="Maroc",Laayoune TV
+https://stream-lb.livemedia.ma/laayounetv/hls/stream_0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="almaghribia" tvg-name="Al Maghribia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Almaghribiax2.png" group-title="Maroc",Al Maghribia
+https://stream-lb.livemedia.ma/almaghribia/hls/stream_0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="aflam" tvg-name="Aflam TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/0/0d/Logo_aflam_tv.png" group-title="Films",Aflam TV
+https://stream-lb.livemedia.ma/aflam/hls/stream_0/playlist.m3u8
